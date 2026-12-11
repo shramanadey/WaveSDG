@@ -1,0 +1,58 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# IDE, editor, and notebook temporary files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.ipynb_checkpoints/
+
+# Checkpoints and exported models
+checkpoints/
+weights/
+*.ckpt
+*.pt
+*.pth
+*.pth.tar
+*.safetensors
+*.onnx
+*.onnx.data
+
+# Datasets and binary artifacts
+data/
+dataset/
+datasets/
+artifacts/
+*.bin
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.tfrecord*
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Logs and generated outputs
+*.log
+logs/
+runs/
+output/
+outputs/
+results/
+tmp/
+temp/
+*.tmp
